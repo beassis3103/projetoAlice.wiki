@@ -3,7 +3,7 @@
 
 ### 1) Storyboard
 
-Link para página do storyboard: 
+Link para página do storyboard: https://github.com/beassis3103/projetoAlice/wiki/Storyboard
 
 
 ### 2) Planejamento da Implementação
