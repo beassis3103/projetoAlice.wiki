@@ -9,7 +9,6 @@ Link para página do storyboard:
 ### 2) Planejamento da Implementação
 
 
-
 ### 3) Link para o Arquivo do projeto do Alice
 https://drive.google.com/file/d/10PWzwKaQMOaoDFbrbSUBsCgF35ybTKk2/view?usp=sharing
 
